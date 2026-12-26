@@ -122,19 +122,19 @@ export function all(store) {
 }
 
 /** Replace everything in one transaction. On failure the old data is untouched. */
-export function replaceAll(sets, notes, selection) {
+export function replaceAll(sets, notes, meta) {
   return enqueue(async () => {
     if (!db) db = await open();
     await transact('readwrite', tx => {
       for (const name of Object.keys(STORES)) tx.objectStore(name).clear();
       for (const r of sets) tx.objectStore('sets').put(r);
       for (const n of notes) tx.objectStore('notes').put(n);
-      tx.objectStore('meta').put({ id: 'selection', ...selection });
+      for (const m of meta) tx.objectStore('meta').put(m);
     });
     dirty = new Map();
     saved.sets = new Map(sets.map(r => [r.id, r]));
     saved.notes = new Map(notes.map(n => [n.week, n]));
-    saved.meta = new Map([['selection', { id: 'selection', ...selection }]]);
+    saved.meta = new Map(meta.map(m => [m.id, m]));
     onChange({ failed: false });
   });
 }

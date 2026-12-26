@@ -36,6 +36,10 @@ All paths are relative, so any subdirectory or domain root works. Any other stat
 
 **Check offline use:** close the app, turn on airplane mode, open it from the home screen, and visit a day you have not opened before. Its pictures should appear.
 
+## Adding more weeks
+
+On the last Sunday (Week 6, then Week 12, and so on), tap **Add weeks 7–12**. The same six weeks repeat with a blank log, and earlier weeks stay as they are. `program.json` does not change.
+
 ## Backups
 
 The log exists only in this browser on this device. Clearing site data can delete it. Changing the web address starts an empty log.

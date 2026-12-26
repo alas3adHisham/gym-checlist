@@ -1,5 +1,6 @@
 import {
-  NOTE_FIELDS, setId, parseWeight, parseWhole, makeBackup, parseBackup, isSelection
+  NOTE_FIELDS, setId, parseWeight, parseWhole, makeBackup, parseBackup, isSelection,
+  extendProgram, isWeekCount
 } from './logic.js';
 import * as store from './store.js';
 
@@ -14,7 +15,8 @@ const NOTE_LABELS = {
   soreness: 'Soreness or setup questions'
 };
 
-let program;
+let source;   // program.json exactly as supplied
+let program;  // the supplied weeks, repeated for every added block
 let selection = { week: 1, day: 1 };
 let rows = [];   // the set rows on screen
 let cards = [];  // the exercise cards on screen
@@ -36,6 +38,26 @@ const setIds = (week, day) => day.moves.flatMap(move =>
   Array.from({ length: program.targetSets }, (_, i) => setId(week, day.day, move.id, i + 1)));
 const countDone = ids => ids.filter(id => store.confirmed('sets', id)?.done).length;
 const now = () => new Date().toISOString();
+
+/* ---------- Added weeks ---------- */
+
+/** Applies the stored number of weeks. Returns true if it changed. */
+function applyWeeks() {
+  const stored = store.current('meta', 'program')?.weeks;
+  const count = isWeekCount(stored, source) ? stored : source.weeks.length;
+  if (program?.weeks.length === count) return false;
+  program = extendProgram(source, count);
+  if (!isSelection(selection, program)) selection = { week: 1, day: 1 };
+  return true;
+}
+
+function addWeeks(count) {
+  store.save('meta', 'program', { id: 'program' }, { weeks: count });
+  applyWeeks();
+  renderNav();
+  renderDay();
+  $('dayTitle').focus({ preventScroll: true });
+}
 
 /* ---------- Navigation ---------- */
 
@@ -279,6 +301,14 @@ function dayEnd(week, day) {
     end.append(button);
   } else {
     end.append(el('p', {}, 'This is the last day of the program. Every day stays open for review.'));
+    const count = program.weeks.length + source.weeks.length;
+    if (isWeekCount(count, source)) {
+      const button = el('button', { type: 'button', className: 'button primary add-weeks' },
+        `Add weeks ${program.weeks.length + 1}–${count}`);
+      button.addEventListener('click', () => addWeeks(count));
+      end.append(el('p', { className: 'muted' },
+        `Repeats the same ${source.weeks.length} weeks with a blank log. Your earlier weeks stay as they are.`), button);
+    }
   }
   return end;
 }
@@ -319,7 +349,7 @@ function closeOnBackdrop(dialog) {
 
 function exportBackup() {
   const { week, day } = selection;
-  const data = makeBackup(store.all('sets'), store.all('notes'), { week, day });
+  const data = makeBackup(program.weeks.length, store.all('sets'), store.all('notes'), { week, day });
   const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 2)], { type: 'application/json' }));
   const link = el('a', { href: url, download: `gym-checklist-backup-${data.exportedAt.slice(0, 10)}.json` });
   document.body.append(link);
@@ -337,14 +367,14 @@ async function chooseBackup() {
   if (!file) return;
   $('dataMessage').textContent = '';
   try {
-    pendingRestore = parseBackup(await file.text(), program);
+    pendingRestore = parseBackup(await file.text(), source);
   } catch (error) {
     $('dataMessage').textContent = `Nothing was changed. ${error.message}`;
     return;
   }
-  const { sets, notes, exportedAt } = pendingRestore;
+  const { weeks, sets, notes, exportedAt } = pendingRestore;
   $('restoreSummary').textContent = `Backup from ${new Date(exportedAt).toLocaleString()}: ` +
-    `${sets.length} logged sets, ${sets.filter(s => s.done).length} done, notes for ${notes.length} weeks.`;
+    `${weeks}-week program, ${sets.length} logged sets, ${sets.filter(s => s.done).length} done, notes for ${notes.length} weeks.`;
   $('restoreDialog').showModal();
 }
 
@@ -353,8 +383,11 @@ async function confirmRestore() {
   $('restoreDialog').close('replace');
   if (!data) return;
   try {
-    await store.replaceAll(data.sets, data.notes, data.selection);
+    await store.replaceAll(data.sets, data.notes, [
+      { id: 'program', weeks: data.weeks }, { id: 'selection', ...data.selection }
+    ]);
     selection = { week: data.selection.week, day: data.selection.day };
+    if (applyWeeks()) renderNav();
     renderDay();
     $('dataMessage').textContent = 'Backup restored.';
   } catch (error) {
@@ -401,7 +434,10 @@ function bindControls() {
   });
   // Pick up changes made in another window of the app.
   document.addEventListener('visibilitychange', () => {
-    if (document.visibilityState === 'visible') store.refresh().then(sync, () => {});
+    if (document.visibilityState !== 'visible') return;
+    store.refresh().then(() => {
+      if (applyWeeks()) { renderNav(); renderDay(); } else sync();
+    }, () => {});
   });
 }
 
@@ -424,7 +460,7 @@ async function start() {
   try {
     const response = await fetch('program.json');
     if (!response.ok) throw new Error(`program.json: ${response.status}`);
-    program = await response.json();
+    source = await response.json();
   } catch (error) {
     console.error(error);
     $('main').textContent = 'The workout program could not be loaded. Connect once and reopen the app.';
@@ -432,6 +468,7 @@ async function start() {
   }
   let opened = true;
   try { await store.refresh(); } catch (error) { console.error(error); opened = false; }
+  applyWeeks();
   const last = store.confirmed('meta', 'selection');
   if (isSelection(last, program)) selection = { week: last.week, day: last.day };
   bindControls();

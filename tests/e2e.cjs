@@ -215,6 +215,32 @@ const step = async (name, fn) => { await fn(); passed++; console.log(`ok - ${nam
     assert.equal(await page.textContent('#where'), 'Week 2 Mon');
   });
 
+  await step('added weeks: weeks 7-12 repeat the plan with a separate log and persist', async () => {
+    await go(6, 7);
+    await shot('9-add-weeks');
+    await page.getByRole('button', { name: 'Add weeks 7–12' }).tap();
+    assert.equal(await page.textContent('#where'), 'Week 6 Sun');
+    assert.equal(await page.locator('#weekSelect option').count(), 12);
+    await page.locator('.next').tap();
+    assert.equal(await page.textContent('#where'), 'Week 7 Mon');
+    assert.deepEqual(await page.locator('.card h3').allTextContents(),
+      program.weeks[0].days[0].moves.map(m => program.exercises[m.id].name));
+    await counter('0 of 14 sets done');
+    assert.equal(await f('Incline chest press', 1, 'weight').inputValue(), '');
+    await f('Incline chest press', 1, 'weight').fill('15');
+    await box('Incline chest press', 1).tap();
+    await counter('1 of 14 sets done');
+    assert.equal((await get(7, 1, 'incline', 1)).weight, 15);
+    await relaunch();
+    assert.equal(await page.textContent('#where'), 'Week 7 Mon');
+    await counter('1 of 14 sets done');
+    await go(1, 1);
+    await counter('14 of 14 sets done');
+    assert.equal(await f('Incline chest press', 1, 'weight').inputValue(), '12.5');
+    await go(12, 7);
+    assert.equal(await page.getByRole('button', { name: 'Add weeks 13–18' }).count(), 1);
+  });
+
   let backup;
   const snapshot = async () => { await settled(); return JSON.stringify([await records('sets'), await records('notes'), await records('meta')]); };
   const choose = text => page.setInputFiles('#restoreFile', { name: 'b.json', mimeType: 'application/json', buffer: Buffer.from(text) });
@@ -249,6 +275,11 @@ const step = async (name, fn) => { await fn(); passed++; console.log(`ok - ${nam
     await page.locator('#restoreConfirm').tap();
     await page.waitForFunction(() => document.querySelector('#dataMessage').textContent === 'Backup restored.');
     assert.equal(await snapshot(), original);
+    const { weeks, ...old } = JSON.parse(backup);
+    await choose(JSON.stringify({ ...old, version: 1, sets: old.sets.filter(s => s.week < 7), selection: { week: 1, day: 1 } }));
+    await page.locator('#restoreConfirm').tap();
+    await page.waitForFunction(() => document.querySelectorAll('#weekSelect option').length === 6);
+    await counter('14 of 14 sets done');
     await page.locator('#guideButton').tap();
   });
 

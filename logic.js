@@ -2,12 +2,23 @@
 // These IDs are part of every saved record. Never change them in a release.
 export const PROGRAM_ID = 'upper-core-6w';
 export const BACKUP_FORMAT = 'gym-checklist-backup';
-export const BACKUP_VERSION = 1;
+export const BACKUP_VERSION = 2; // Version 1 had no `weeks` and always meant the first six.
+const MAX_WEEKS = 600;
 export const NOTE_FIELDS = ['settings', 'comfort', 'soreness'];
 
 export const setId = (week, day, exercise, set) => `${PROGRAM_ID}/w${week}/d${day}/${exercise}/s${set}`;
 
 export const unitsFor = log => ({ machine: ['kg', 'pin'], kgEach: ['kgEach'], bodyweight: [null] })[log];
+
+/** The supplied weeks repeated in order: with six supplied, week 7 is week 1 again, with its own log. */
+export function extendProgram(source, count) {
+  const weeks = Array.from({ length: count }, (_, i) => ({ ...source.weeks[i % source.weeks.length], week: i + 1 }));
+  return { ...source, weeks };
+}
+
+/** Weeks are only ever added as whole blocks of the supplied program. */
+export const isWeekCount = (n, source) =>
+  Number.isInteger(n) && n > 0 && n <= MAX_WEEKS && n % source.weeks.length === 0;
 
 /** Every loggable set in the program, keyed by its stable ID. */
 export function indexSets(program) {
@@ -67,22 +78,25 @@ function needKeys(object, keys, what) {
   need(actual.length === keys.length && keys.every(k => Object.hasOwn(object, k)), `${what} has missing or unknown fields.`);
 }
 
-export function makeBackup(sets, notes, selection) {
+export function makeBackup(weeks, sets, notes, selection) {
   return {
     format: BACKUP_FORMAT, version: BACKUP_VERSION, programId: PROGRAM_ID,
-    exportedAt: new Date().toISOString(), sets, notes, selection
+    exportedAt: new Date().toISOString(), weeks, sets, notes, selection
   };
 }
 
-/** Throws a readable error unless the whole file is valid. Changes nothing. */
-export function parseBackup(text, program) {
+/** Throws a readable error unless the whole file is valid. Changes nothing. `source` is the supplied program. */
+export function parseBackup(text, source) {
   let data;
   try { data = JSON.parse(text); } catch { throw new Error('This file is not valid JSON.'); }
   need(isObject(data) && data.format === BACKUP_FORMAT, 'This is not a Gym Checklist backup.');
-  need(data.version === BACKUP_VERSION, 'This backup version is not supported.');
+  need(data.version === 1 || data.version === BACKUP_VERSION, 'This backup version is not supported.');
   need(data.programId === PROGRAM_ID, 'This backup is for a different program.');
-  needKeys(data, ['format', 'version', 'programId', 'exportedAt', 'sets', 'notes', 'selection'], 'The backup');
+  if (data.version === 1) data = { weeks: source.weeks.length, ...data };
+  needKeys(data, ['format', 'version', 'programId', 'exportedAt', 'weeks', 'sets', 'notes', 'selection'], 'The backup');
   need(isTime(data.exportedAt), 'The backup date is not valid.');
+  need(isWeekCount(data.weeks, source), 'The number of weeks is not valid.');
+  const program = extendProgram(source, data.weeks);
   need(Array.isArray(data.sets) && Array.isArray(data.notes), 'The backup lists are not valid.');
 
   const index = indexSets(program);

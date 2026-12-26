@@ -1,5 +1,5 @@
 // Change VERSION whenever any file in the app changes. The log lives in IndexedDB and is never touched here.
-const VERSION = '1';
+const VERSION = '2';
 // Other sites can share this origin on GitHub Pages, so cache names include this app's own scope.
 const PREFIX = `gym-checklist|${self.registration.scope}|`;
 const CACHE = PREFIX + VERSION;

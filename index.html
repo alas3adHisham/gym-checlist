@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'">
+<meta name="theme-color" content="#17181b">
+<meta name="description" content="Six-week upper body and core gym checklist. Works offline.">
+<title>Gym Checklist</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="styles.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header class="top">
+  <h1>Upper body &amp; core</h1>
+  <button type="button" id="guideButton" class="button" aria-expanded="false" aria-controls="guide">Guide</button>
+</header>
+
+<section id="guide" class="panel" aria-label="Training guide" hidden>
+  <h2>Training guide</h2>
+  <ul>
+    <li>Warm up gently and try unfamiliar movements with minimal resistance. Ask staff to check machine setup. Exhale during effort and control the return.</li>
+    <li>Light sets should leave at least five more good reps possible. On focus days, only the first two exercises get extra effort. Leave two or three good reps on those sets. Start easier in week one.</li>
+    <li>Rest 60–90 seconds between sets, longer when needed. Ten reps is a target. Stop sooner if something hurts or form breaks down. Take extra rest when soreness affects movement. Skip missed sets.</li>
+    <li>Begin at the lightest comfortable load. When both sets are easy on two comparable visits, consider the smallest available increase. The app never changes weights on its own.</li>
+    <li>If a press angle is unavailable, use the horizontal machine. If that repeats the other focus exercise, use a comfortable wall push-up instead. Follow the machine’s designed path.</li>
+  </ul>
+  <h2>Data</h2>
+  <p>Your log stays in this browser on this device. Clearing site data can remove it. Export a backup before moving phones or changing the app’s web address.</p>
+  <div class="actions">
+    <button type="button" id="exportButton" class="button">Export backup</button>
+    <button type="button" id="restoreButton" class="button">Restore backup</button>
+    <input type="file" id="restoreFile" accept="application/json,.json" aria-label="Backup file" hidden>
+  </div>
+  <p id="dataMessage" role="status"></p>
+  <p id="offlineState" class="muted">Offline copy: not ready yet</p>
+</section>
+
+<nav aria-label="Choose a workout">
+  <label for="weekSelect" class="visually-hidden">Week</label>
+  <select id="weekSelect"></select>
+  <div id="days" class="days" role="group" aria-label="Day"></div>
+</nav>
+
+<div id="strip" class="strip">
+  <div class="strip-line">
+    <strong id="where"></strong>
+    <span id="counter" role="status"></span>
+    <span id="saveState" class="muted"></span>
+  </div>
+  <progress id="progress" max="1" value="0" aria-label="Sets done"></progress>
+  <div id="saveError" class="save-error" role="alert" hidden>
+    <span>Couldn’t save on this device. Your latest entries are only on this screen.</span>
+    <button type="button" id="retryButton" class="button">Try again</button>
+  </div>
+</div>
+
+<main id="main"><p>Loading…</p></main>
+
+<dialog id="imageDialog" class="image-dialog" aria-labelledby="imageTitle">
+  <div class="dialog-head">
+    <h2 id="imageTitle"></h2>
+    <button type="button" id="imageClose" class="button">Close</button>
+  </div>
+  <div id="imageScroll" class="image-scroll" tabindex="0" role="group" aria-label="Enlarged illustration"><img id="imageLarge" alt="" width="450" height="190"></div>
+  <p>Start on the left, finish on the right.<span class="swipe-hint"> Swipe sideways to see both.</span></p>
+</dialog>
+
+<dialog id="restoreDialog" class="confirm-dialog" aria-labelledby="restoreTitle">
+  <h2 id="restoreTitle">Replace your current log?</h2>
+  <p id="restoreSummary"></p>
+  <p>Everything saved in this app now will be replaced. This cannot be undone.</p>
+  <div class="actions">
+    <button type="button" id="restoreCancel" class="button">Cancel</button>
+    <button type="button" id="restoreConfirm" class="button primary">Replace my log</button>
+  </div>
+</dialog>
+<noscript>This app needs JavaScript.</noscript>
+</body>
+</html>

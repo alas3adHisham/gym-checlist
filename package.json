@@ -1,0 +1,6 @@
+{
+  "name": "gym-checklist",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node --test tests/logic.test.js && node tests/e2e.cjs" }
+}

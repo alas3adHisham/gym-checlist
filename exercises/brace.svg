@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" version="1.1" width="450" height="190" viewBox="0 0 450 190">
+<path d="M12 0H438C444.6336 0 450 5.3664 450 12V178C450 184.6336 444.6336 190 438 190H12C5.3664 190 0 184.6336 0 178V12C0 5.3664 5.3664 0 12 0Z" fill="#f2f5f7" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M190 165C190 167.2091 151.9442 169 105 169 58.0558 169 20 167.2091 20 165 20 162.7909 58.0558 161 105 161 151.9442 161 190 162.7909 190 165" fill="#d2e1e5" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" stroke-width="7" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8fa4b0" d="M48 165H133"/>
+<path transform="matrix(1,0,0,1,5,7)" stroke-width="1.82" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#acc0c8" d="M48 164H133"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M45.5 164H51.5C52.3292 164 53 164.6708 53 165.5V167.5C53 168.3292 52.3292 169 51.5 169H45.5C44.6708 169 44 168.3292 44 167.5V165.5C44 164.6708 44.6708 164 45.5 164Z" fill="#304b60" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M130.5 164H136.5C137.3292 164 138 164.6708 138 165.5V167.5C138 168.3292 137.3292 169 136.5 169H130.5C129.6708 169 129 168.3292 129 167.5V165.5C129 164.6708 129.6708 164 130.5 164Z" fill="#304b60" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" stroke-width="9" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8fa4b0" d="M101 131V163"/>
+<path transform="matrix(1,0,0,1,5,7)" stroke-width="2.34" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#acc0c8" d="M101 130V162"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M105 150.5C105 152.7091 103.2091 154.5 101 154.5 98.79086 154.5 97 152.7091 97 150.5 97 148.2909 98.79086 146.5 101 146.5 103.2091 146.5 105 148.2909 105 150.5" fill="#526c7f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M103.16 150.5C103.16 151.6929 102.1929 152.66 101 152.66 99.80706 152.66 98.84 151.6929 98.84 150.5 98.84 149.3071 99.80706 148.34 101 148.34 102.1929 148.34 103.16 149.3071 103.16 150.5" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M102.2 150.5C102.2 151.1627 101.6627 151.7 101 151.7 100.3373 151.7 99.8 151.1627 99.8 150.5 99.8 149.8373 100.3373 149.3 101 149.3 101.6627 149.3 102.2 149.8373 102.2 150.5" fill="#e4542b" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M89 131H125C127.2112 131 129 132.7888 129 135V137C129 139.2112 127.2112 141 125 141H89C86.7888 141 85 139.2112 85 137V135C85 132.7888 86.7888 131 89 131Z" fill="#304b60" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M148.8796 119.51 150.1986 131.7251 137.8414 132.7549 137.1204 120.49Z" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M148.9 120C148.9 123.2585 146.2585 125.9 143 125.9 139.7415 125.9 137.1 123.2585 137.1 120 137.1 116.7415 139.7415 114.1 143 114.1 146.2585 114.1 148.9 116.7415 148.9 120" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M150.22 132.24C150.22 135.6642 147.4442 138.44 144.02 138.44 140.5958 138.44 137.82 135.6642 137.82 132.24 137.82 128.8158 140.5958 126.04 144.02 126.04 147.4442 126.04 150.22 128.8158 150.22 132.24" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M150.1686 131.3651 149.7869 155.6844 142.2131 156.3156 137.8114 132.3949Z" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M150.19 131.88C150.19 135.3042 147.4142 138.08 143.99 138.08 140.5658 138.08 137.79 135.3042 137.79 131.88 137.79 128.4558 140.5658 125.68 143.99 125.68 147.4142 125.68 150.19 128.4558 150.19 131.88" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M149.8 156C149.8 158.0987 148.0987 159.8 146 159.8 143.9013 159.8 142.2 158.0987 142.2 156 142.2 153.9013 143.9013 152.2 146 152.2 148.0987 152.2 149.8 153.9013 149.8 156" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M97 110.9 143 113.9V126.1L97 129.1Z" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M106.1 120C106.1 125.0258 102.0258 129.1 97 129.1 91.97421 129.1 87.9 125.0258 87.9 120 87.9 114.9742 91.97421 110.9 97 110.9 102.0258 110.9 106.1 114.9742 106.1 120" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M149.1 120C149.1 123.3689 146.3689 126.1 143 126.1 139.6311 126.1 136.9 123.3689 136.9 120 136.9 116.6311 139.6311 113.9 143 113.9 146.3689 113.9 149.1 116.6311 149.1 120" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M97 109.3 131.04 111.5V128.5L97 130.7Z" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M107.7 120C107.7 125.9094 102.9094 130.7 97 130.7 91.09055 130.7 86.3 125.9094 86.3 120 86.3 114.0906 91.09055 109.3 97 109.3 102.9094 109.3 107.7 114.0906 107.7 120" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M139.54 120C139.54 124.6944 135.7344 128.5 131.04 128.5 126.3456 128.5 122.54 124.6944 122.54 120 122.54 115.3056 126.3456 111.5 131.04 111.5 135.7344 111.5 139.54 115.3056 139.54 120" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,151,163)" d="M-4-5H4C4.5528-5 5-4.5528 5-4V2C5 2.5528 4.5528 3 4 3H-4C-4.5528 3-5 2.5528-5 2V-4C-5-4.5528-4.5528-5-4-5Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,151,163)" d="M-5 0 3-1 7 2 14 4 15 8H-6Z" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,151,163)" stroke-width="2.4" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M-5 8H14"/>
+<path transform="matrix(1,0,0,1,151,163)" stroke-width="2" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ce492b" d="M-4 7H2"/>
+<path transform="matrix(1,0,0,1,151,163)" stroke-width="1.3" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M5 3 8 2"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M101.659 72.73989 96.57187 99.50799 87.42813 98.49201 88.34098 71.26011Z" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M101.7 72C101.7 75.70031 98.70031 78.7 95 78.7 91.29969 78.7 88.3 75.70031 88.3 72 88.3 68.29969 91.29969 65.3 95 65.3 98.70031 65.3 101.7 68.29969 101.7 72" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M96.6 99C96.6 101.5405 94.54051 103.6 92 103.6 89.45949 103.6 87.4 101.5405 87.4 99 87.4 96.45949 89.45949 94.4 92 94.4 94.54051 94.4 96.6 96.45949 96.6 99" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M93.03005 94.10725 111.6695 99.81971 110.3305 106.1803 90.96995 103.8927Z" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M97 99C97 101.7614 94.76142 104 92 104 89.23858 104 87 101.7614 87 99 87 96.23858 89.23858 94 92 94 94.76142 94 97 96.23858 97 99" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M114.25 103C114.25 104.7949 112.7949 106.25 111 106.25 109.2051 106.25 107.75 104.7949 107.75 103 107.75 101.2051 109.2051 99.75 111 99.75 112.7949 99.75 114.25 101.2051 114.25 103" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M102.2554 72.80615 100.5302 81.0878 87.60976 79.6522 87.74465 71.19385Z" fill="#00675f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M102.3 72C102.3 76.03168 99.03168 79.3 95 79.3 90.96832 79.3 87.7 76.03168 87.7 72 87.7 67.96832 90.96832 64.7 95 64.7 99.03168 64.7 102.3 67.96832 102.3 72" fill="#00675f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M100.57 80.37C100.57 83.95985 97.65985 86.87 94.07 86.87 90.48015 86.87 87.57 83.95985 87.57 80.37 87.57 76.78015 90.48015 73.87 94.07 73.87 97.65985 73.87 100.57 76.78015 100.57 80.37" fill="#00675f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M115.5 103C115.5 105.4853 113.4853 107.5 111 107.5 108.5147 107.5 106.5 105.4853 106.5 103 106.5 100.5147 108.5147 98.5 111 98.5 113.4853 98.5 115.5 100.5147 115.5 103" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M136.8796 119.51 138.1986 131.7251 125.8414 132.7549 125.1204 120.49Z" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M136.9 120C136.9 123.2585 134.2585 125.9 131 125.9 127.7415 125.9 125.1 123.2585 125.1 120 125.1 116.7415 127.7415 114.1 131 114.1 134.2585 114.1 136.9 116.7415 136.9 120" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M138.22 132.24C138.22 135.6642 135.4442 138.44 132.02 138.44 128.5958 138.44 125.82 135.6642 125.82 132.24 125.82 128.8158 128.5958 126.04 132.02 126.04 135.4442 126.04 138.22 128.8158 138.22 132.24" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M138.1686 131.3651 137.7869 155.6844 130.2131 156.3156 125.8114 132.3949Z" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M138.19 131.88C138.19 135.3042 135.4142 138.08 131.99 138.08 128.5658 138.08 125.79 135.3042 125.79 131.88 125.79 128.4558 128.5658 125.68 131.99 125.68 135.4142 125.68 138.19 128.4558 138.19 131.88" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M137.8 156C137.8 158.0987 136.0987 159.8 134 159.8 131.9013 159.8 130.2 158.0987 130.2 156 130.2 153.9013 131.9013 152.2 134 152.2 136.0987 152.2 137.8 153.9013 137.8 156" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M95 110.9 131 113.9V126.1L95 129.1Z" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M104.1 120C104.1 125.0258 100.0258 129.1 95 129.1 89.97421 129.1 85.9 125.0258 85.9 120 85.9 114.9742 89.97421 110.9 95 110.9 100.0258 110.9 104.1 114.9742 104.1 120" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M137.1 120C137.1 123.3689 134.3689 126.1 131 126.1 127.6311 126.1 124.9 123.3689 124.9 120 124.9 116.6311 127.6311 113.9 131 113.9 134.3689 113.9 137.1 116.6311 137.1 120" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M95 109.3 121.64 111.5V128.5L95 130.7Z" fill="#263e59" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M105.7 120C105.7 125.9094 100.9094 130.7 95 130.7 89.09055 130.7 84.3 125.9094 84.3 120 84.3 114.0906 89.09055 109.3 95 109.3 100.9094 109.3 105.7 114.0906 105.7 120" fill="#263e59" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M130.14 120C130.14 124.6944 126.3344 128.5 121.64 128.5 116.9456 128.5 113.14 124.6944 113.14 120 113.14 115.3056 116.9456 111.5 121.64 111.5 126.3344 111.5 130.14 115.3056 130.14 120" fill="#263e59" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" stroke-width="2.2" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#41607a" d="M101.48 120H118.04"/>
+<path transform="matrix(1,0,0,1,139,163)" d="M-4-5H4C4.5528-5 5-4.5528 5-4V2C5 2.5528 4.5528 3 4 3H-4C-4.5528 3-5 2.5528-5 2V-4C-5-4.5528-4.5528-5-4-5Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,139,163)" d="M-5 0 3-1 7 2 14 4 15 8H-6Z" fill="#274760" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,139,163)" stroke-width="2.4" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M-5 8H14"/>
+<path transform="matrix(1,0,0,1,139,163)" stroke-width="2" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ce492b" d="M-4 7H2"/>
+<path transform="matrix(1,0,0,1,139,163)" stroke-width="1.3" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M5 3 8 2"/>
+<path transform="matrix(1,0,0,1,100,79)" stroke-width="10" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c67b52" d="M0 1V-13"/>
+<path transform="matrix(1,0,0,1,101,58)" d="M9 0C9 6.51696 4.522847 11.8-1 11.8-6.522847 11.8-11 6.51696-11 0-11-6.51696-6.522847-11.8-1-11.8 4.522847-11.8 9-6.51696 9 0" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,101,58)" d="M7-3 12 3 8 4Z" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,101,58)" d="M-6 1H0L3 6 9 5 8 10 4 12-3 10Z" fill="#56382c" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,101,58)" d="M7.6-6C7.6-2.134007 3.301934 1-2 1-7.301934 1-11.6-2.134007-11.6-6-11.6-9.865993-7.301934-13-2-13 3.301934-13 7.6-9.865993 7.6-6" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,101,58)" d="M-10 3-11-6-5-12H9L10-6H2L-2 2Z" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,101,58)" d="M.3 1C.3 2.270255-.729745 3.3-2 3.3-3.270255 3.3-4.3 2.270255-4.3 1-4.3-.270255-3.270255-1.3-2-1.3-.729745-1.3 .3-.270255 .3 1" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,101,58)" d="M7-.5C7 .052285 6.552285 .5 6 .5 5.447715 .5 5 .052285 5-.5 5-1.052285 5.447715-1.5 6-1.5 6.552285-1.5 7-1.052285 7-.5" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,101,58)" stroke-width="1" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#182c40" d="M4-3H8"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M106.5 72 105 120H85L83.5 72Z" fill="#078b81" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M106.5 72C106.5 78.35127 101.3513 83.5 95 83.5 88.64873 83.5 83.5 78.35127 83.5 72 83.5 65.64873 88.64873 60.5 95 60.5 101.3513 60.5 106.5 65.64873 106.5 72" fill="#078b81" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M105 120C105 125.5228 100.5228 130 95 130 89.47715 130 85 125.5228 85 120 85 114.4772 89.47715 110 95 110 100.5228 110 105 114.4772 105 120" fill="#078b81" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,100,79)" d="M-10 1-7 7-5 44-10 45Z" fill="#006c66" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,100,79)" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M3 0H7"/>
+<path transform="matrix(1,0,0,1,100,79)" d="M-9 44H9C10.1056 44 11 44.8944 11 46V50C11 51.1056 10.1056 52 9 52H-9C-10.1056 52-11 51.1056-11 50V46C-11 44.8944-10.1056 44-9 44Z" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M101.4239 73.90339 91.41047 100.3068 82.58953 97.69319 88.57605 70.09661Z" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M101.7 72C101.7 75.70031 98.70031 78.7 95 78.7 91.29969 78.7 88.3 75.70031 88.3 72 88.3 68.29969 91.29969 65.3 95 65.3 98.70031 65.3 101.7 68.29969 101.7 72" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M91.6 99C91.6 101.5405 89.54051 103.6 87 103.6 84.45949 103.6 82.4 101.5405 82.4 99 82.4 96.45949 84.45949 94.4 87 94.4 89.54051 94.4 91.6 96.45949 91.6 99" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M88.03005 94.10725 106.6695 99.81971 105.3305 106.1803 85.96995 103.8927Z" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M92 99C92 101.7614 89.76142 104 87 104 84.23858 104 82 101.7614 82 99 82 96.23858 84.23858 94 87 94 89.76142 94 92 96.23858 92 99" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M109.25 103C109.25 104.7949 107.7949 106.25 106 106.25 104.2051 106.25 102.75 104.7949 102.75 103 102.75 101.2051 104.2051 99.75 106 99.75 107.7949 99.75 109.25 101.2051 109.25 103" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M101.9992 74.07384 98.75219 82.21657 86.28781 78.52343 88.00077 69.92616Z" fill="#009a8b" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M102.3 72C102.3 76.03168 99.03168 79.3 95 79.3 90.96832 79.3 87.7 76.03168 87.7 72 87.7 67.96832 90.96832 64.7 95 64.7 99.03168 64.7 102.3 67.96832 102.3 72" fill="#009a8b" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M99.02 80.37C99.02 83.95985 96.10985 86.87 92.52 86.87 88.93015 86.87 86.02 83.95985 86.02 80.37 86.02 76.78015 88.93015 73.87 92.52 73.87 96.10985 73.87 99.02 76.78015 99.02 80.37" fill="#009a8b" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,5,7)" d="M110.5 103C110.5 105.4853 108.4853 107.5 106 107.5 103.5147 107.5 101.5 105.4853 101.5 103 101.5 100.5147 103.5147 98.5 106 98.5 108.4853 98.5 110.5 100.5147 110.5 103" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M190 165C190 167.2091 151.9442 169 105 169 58.0558 169 20 167.2091 20 165 20 162.7909 58.0558 161 105 161 151.9442 161 190 162.7909 190 165" fill="#d2e1e5" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" stroke-width="7" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8fa4b0" d="M48 165H133"/>
+<path transform="matrix(1,0,0,1,235,7)" stroke-width="1.82" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#acc0c8" d="M48 164H133"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M45.5 164H51.5C52.3292 164 53 164.6708 53 165.5V167.5C53 168.3292 52.3292 169 51.5 169H45.5C44.6708 169 44 168.3292 44 167.5V165.5C44 164.6708 44.6708 164 45.5 164Z" fill="#304b60" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M130.5 164H136.5C137.3292 164 138 164.6708 138 165.5V167.5C138 168.3292 137.3292 169 136.5 169H130.5C129.6708 169 129 168.3292 129 167.5V165.5C129 164.6708 129.6708 164 130.5 164Z" fill="#304b60" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" stroke-width="9" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#8fa4b0" d="M101 131V163"/>
+<path transform="matrix(1,0,0,1,235,7)" stroke-width="2.34" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#acc0c8" d="M101 130V162"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M105 150.5C105 152.7091 103.2091 154.5 101 154.5 98.79086 154.5 97 152.7091 97 150.5 97 148.2909 98.79086 146.5 101 146.5 103.2091 146.5 105 148.2909 105 150.5" fill="#526c7f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M103.16 150.5C103.16 151.6929 102.1929 152.66 101 152.66 99.80706 152.66 98.84 151.6929 98.84 150.5 98.84 149.3071 99.80706 148.34 101 148.34 102.1929 148.34 103.16 149.3071 103.16 150.5" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M102.2 150.5C102.2 151.1627 101.6627 151.7 101 151.7 100.3373 151.7 99.8 151.1627 99.8 150.5 99.8 149.8373 100.3373 149.3 101 149.3 101.6627 149.3 102.2 149.8373 102.2 150.5" fill="#e4542b" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M89 131H125C127.2112 131 129 132.7888 129 135V137C129 139.2112 127.2112 141 125 141H89C86.7888 141 85 139.2112 85 137V135C85 132.7888 86.7888 131 89 131Z" fill="#304b60" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M148.8796 119.51 150.1986 131.7251 137.8414 132.7549 137.1204 120.49Z" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M148.9 120C148.9 123.2585 146.2585 125.9 143 125.9 139.7415 125.9 137.1 123.2585 137.1 120 137.1 116.7415 139.7415 114.1 143 114.1 146.2585 114.1 148.9 116.7415 148.9 120" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M150.22 132.24C150.22 135.6642 147.4442 138.44 144.02 138.44 140.5958 138.44 137.82 135.6642 137.82 132.24 137.82 128.8158 140.5958 126.04 144.02 126.04 147.4442 126.04 150.22 128.8158 150.22 132.24" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M150.1686 131.3651 149.7869 155.6844 142.2131 156.3156 137.8114 132.3949Z" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M150.19 131.88C150.19 135.3042 147.4142 138.08 143.99 138.08 140.5658 138.08 137.79 135.3042 137.79 131.88 137.79 128.4558 140.5658 125.68 143.99 125.68 147.4142 125.68 150.19 128.4558 150.19 131.88" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M149.8 156C149.8 158.0987 148.0987 159.8 146 159.8 143.9013 159.8 142.2 158.0987 142.2 156 142.2 153.9013 143.9013 152.2 146 152.2 148.0987 152.2 149.8 153.9013 149.8 156" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M97 110.9 143 113.9V126.1L97 129.1Z" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M106.1 120C106.1 125.0258 102.0258 129.1 97 129.1 91.97421 129.1 87.9 125.0258 87.9 120 87.9 114.9742 91.97421 110.9 97 110.9 102.0258 110.9 106.1 114.9742 106.1 120" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M149.1 120C149.1 123.3689 146.3689 126.1 143 126.1 139.6311 126.1 136.9 123.3689 136.9 120 136.9 116.6311 139.6311 113.9 143 113.9 146.3689 113.9 149.1 116.6311 149.1 120" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M97 109.3 131.04 111.5V128.5L97 130.7Z" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M107.7 120C107.7 125.9094 102.9094 130.7 97 130.7 91.09055 130.7 86.3 125.9094 86.3 120 86.3 114.0906 91.09055 109.3 97 109.3 102.9094 109.3 107.7 114.0906 107.7 120" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M139.54 120C139.54 124.6944 135.7344 128.5 131.04 128.5 126.3456 128.5 122.54 124.6944 122.54 120 122.54 115.3056 126.3456 111.5 131.04 111.5 135.7344 111.5 139.54 115.3056 139.54 120" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,381,163)" d="M-4-5H4C4.5528-5 5-4.5528 5-4V2C5 2.5528 4.5528 3 4 3H-4C-4.5528 3-5 2.5528-5 2V-4C-5-4.5528-4.5528-5-4-5Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,381,163)" d="M-5 0 3-1 7 2 14 4 15 8H-6Z" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,381,163)" stroke-width="2.4" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M-5 8H14"/>
+<path transform="matrix(1,0,0,1,381,163)" stroke-width="2" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ce492b" d="M-4 7H2"/>
+<path transform="matrix(1,0,0,1,381,163)" stroke-width="1.3" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M5 3 8 2"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M101.659 72.73989 96.57187 99.50799 87.42813 98.49201 88.34098 71.26011Z" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M101.7 72C101.7 75.70031 98.70031 78.7 95 78.7 91.29969 78.7 88.3 75.70031 88.3 72 88.3 68.29969 91.29969 65.3 95 65.3 98.70031 65.3 101.7 68.29969 101.7 72" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M96.6 99C96.6 101.5405 94.54051 103.6 92 103.6 89.45949 103.6 87.4 101.5405 87.4 99 87.4 96.45949 89.45949 94.4 92 94.4 94.54051 94.4 96.6 96.45949 96.6 99" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M93.03005 94.10725 111.6695 99.81971 110.3305 106.1803 90.96995 103.8927Z" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M97 99C97 101.7614 94.76142 104 92 104 89.23858 104 87 101.7614 87 99 87 96.23858 89.23858 94 92 94 94.76142 94 97 96.23858 97 99" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M114.25 103C114.25 104.7949 112.7949 106.25 111 106.25 109.2051 106.25 107.75 104.7949 107.75 103 107.75 101.2051 109.2051 99.75 111 99.75 112.7949 99.75 114.25 101.2051 114.25 103" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M102.2554 72.80615 100.5302 81.0878 87.60976 79.6522 87.74465 71.19385Z" fill="#00675f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M102.3 72C102.3 76.03168 99.03168 79.3 95 79.3 90.96832 79.3 87.7 76.03168 87.7 72 87.7 67.96832 90.96832 64.7 95 64.7 99.03168 64.7 102.3 67.96832 102.3 72" fill="#00675f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M100.57 80.37C100.57 83.95985 97.65985 86.87 94.07 86.87 90.48015 86.87 87.57 83.95985 87.57 80.37 87.57 76.78015 90.48015 73.87 94.07 73.87 97.65985 73.87 100.57 76.78015 100.57 80.37" fill="#00675f" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M115.5 103C115.5 105.4853 113.4853 107.5 111 107.5 108.5147 107.5 106.5 105.4853 106.5 103 106.5 100.5147 108.5147 98.5 111 98.5 113.4853 98.5 115.5 100.5147 115.5 103" fill="#965637" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M136.8796 119.51 138.1986 131.7251 125.8414 132.7549 125.1204 120.49Z" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M136.9 120C136.9 123.2585 134.2585 125.9 131 125.9 127.7415 125.9 125.1 123.2585 125.1 120 125.1 116.7415 127.7415 114.1 131 114.1 134.2585 114.1 136.9 116.7415 136.9 120" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M138.22 132.24C138.22 135.6642 135.4442 138.44 132.02 138.44 128.5958 138.44 125.82 135.6642 125.82 132.24 125.82 128.8158 128.5958 126.04 132.02 126.04 135.4442 126.04 138.22 128.8158 138.22 132.24" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M138.1686 131.3651 137.7869 155.6844 130.2131 156.3156 125.8114 132.3949Z" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M138.19 131.88C138.19 135.3042 135.4142 138.08 131.99 138.08 128.5658 138.08 125.79 135.3042 125.79 131.88 125.79 128.4558 128.5658 125.68 131.99 125.68 135.4142 125.68 138.19 128.4558 138.19 131.88" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M137.8 156C137.8 158.0987 136.0987 159.8 134 159.8 131.9013 159.8 130.2 158.0987 130.2 156 130.2 153.9013 131.9013 152.2 134 152.2 136.0987 152.2 137.8 153.9013 137.8 156" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M95 110.9 131 113.9V126.1L95 129.1Z" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M104.1 120C104.1 125.0258 100.0258 129.1 95 129.1 89.97421 129.1 85.9 125.0258 85.9 120 85.9 114.9742 89.97421 110.9 95 110.9 100.0258 110.9 104.1 114.9742 104.1 120" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M137.1 120C137.1 123.3689 134.3689 126.1 131 126.1 127.6311 126.1 124.9 123.3689 124.9 120 124.9 116.6311 127.6311 113.9 131 113.9 134.3689 113.9 137.1 116.6311 137.1 120" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M95 109.3 121.64 111.5V128.5L95 130.7Z" fill="#263e59" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M105.7 120C105.7 125.9094 100.9094 130.7 95 130.7 89.09055 130.7 84.3 125.9094 84.3 120 84.3 114.0906 89.09055 109.3 95 109.3 100.9094 109.3 105.7 114.0906 105.7 120" fill="#263e59" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M130.14 120C130.14 124.6944 126.3344 128.5 121.64 128.5 116.9456 128.5 113.14 124.6944 113.14 120 113.14 115.3056 116.9456 111.5 121.64 111.5 126.3344 111.5 130.14 115.3056 130.14 120" fill="#263e59" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" stroke-width="2.2" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#41607a" d="M101.48 120H118.04"/>
+<path transform="matrix(1,0,0,1,369,163)" d="M-4-5H4C4.5528-5 5-4.5528 5-4V2C5 2.5528 4.5528 3 4 3H-4C-4.5528 3-5 2.5528-5 2V-4C-5-4.5528-4.5528-5-4-5Z" fill="#ffffff" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,369,163)" d="M-5 0 3-1 7 2 14 4 15 8H-6Z" fill="#274760" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,369,163)" stroke-width="2.4" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M-5 8H14"/>
+<path transform="matrix(1,0,0,1,369,163)" stroke-width="2" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ce492b" d="M-4 7H2"/>
+<path transform="matrix(1,0,0,1,369,163)" stroke-width="1.3" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M5 3 8 2"/>
+<path transform="matrix(1,0,0,1,330,79)" stroke-width="10" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#c67b52" d="M0 1V-13"/>
+<path transform="matrix(1,0,0,1,331,58)" d="M9 0C9 6.51696 4.522847 11.8-1 11.8-6.522847 11.8-11 6.51696-11 0-11-6.51696-6.522847-11.8-1-11.8 4.522847-11.8 9-6.51696 9 0" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,331,58)" d="M7-3 12 3 8 4Z" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,331,58)" d="M-6 1H0L3 6 9 5 8 10 4 12-3 10Z" fill="#56382c" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,331,58)" d="M7.6-6C7.6-2.134007 3.301934 1-2 1-7.301934 1-11.6-2.134007-11.6-6-11.6-9.865993-7.301934-13-2-13 3.301934-13 7.6-9.865993 7.6-6" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,331,58)" d="M-10 3-11-6-5-12H9L10-6H2L-2 2Z" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,331,58)" d="M.3 1C.3 2.270255-.729745 3.3-2 3.3-3.270255 3.3-4.3 2.270255-4.3 1-4.3-.270255-3.270255-1.3-2-1.3-.729745-1.3 .3-.270255 .3 1" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,331,58)" d="M7-.5C7 .052285 6.552285 .5 6 .5 5.447715 .5 5 .052285 5-.5 5-1.052285 5.447715-1.5 6-1.5 6.552285-1.5 7-1.052285 7-.5" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,331,58)" stroke-width="1" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#182c40" d="M4-3H8"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M106.5 72 105 120H85L83.5 72Z" fill="#078b81" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M106.5 72C106.5 78.35127 101.3513 83.5 95 83.5 88.64873 83.5 83.5 78.35127 83.5 72 83.5 65.64873 88.64873 60.5 95 60.5 101.3513 60.5 106.5 65.64873 106.5 72" fill="#078b81" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M105 120C105 125.5228 100.5228 130 95 130 89.47715 130 85 125.5228 85 120 85 114.4772 89.47715 110 95 110 100.5228 110 105 114.4772 105 120" fill="#078b81" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,330,79)" d="M-10 1-7 7-5 44-10 45Z" fill="#006c66" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,330,79)" stroke-width="1.5" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ffffff" d="M3 0H7"/>
+<path transform="matrix(1,0,0,1,330,79)" d="M-9 44H9C10.1056 44 11 44.8944 11 46V50C11 51.1056 10.1056 52 9 52H-9C-10.1056 52-11 51.1056-11 50V46C-11 44.8944-10.1056 44-9 44Z" fill="#182c40" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M101.4239 73.90339 91.41047 100.3068 82.58953 97.69319 88.57605 70.09661Z" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M101.7 72C101.7 75.70031 98.70031 78.7 95 78.7 91.29969 78.7 88.3 75.70031 88.3 72 88.3 68.29969 91.29969 65.3 95 65.3 98.70031 65.3 101.7 68.29969 101.7 72" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M91.6 99C91.6 101.5405 89.54051 103.6 87 103.6 84.45949 103.6 82.4 101.5405 82.4 99 82.4 96.45949 84.45949 94.4 87 94.4 89.54051 94.4 91.6 96.45949 91.6 99" fill="#c67b52" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M88.03005 94.10725 106.6695 99.81971 105.3305 106.1803 85.96995 103.8927Z" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M92 99C92 101.7614 89.76142 104 87 104 84.23858 104 82 101.7614 82 99 82 96.23858 84.23858 94 87 94 89.76142 94 92 96.23858 92 99" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M109.25 103C109.25 104.7949 107.7949 106.25 106 106.25 104.2051 106.25 102.75 104.7949 102.75 103 102.75 101.2051 104.2051 99.75 106 99.75 107.7949 99.75 109.25 101.2051 109.25 103" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M101.9992 74.07384 98.75219 82.21657 86.28781 78.52343 88.00077 69.92616Z" fill="#009a8b" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M102.3 72C102.3 76.03168 99.03168 79.3 95 79.3 90.96832 79.3 87.7 76.03168 87.7 72 87.7 67.96832 90.96832 64.7 95 64.7 99.03168 64.7 102.3 67.96832 102.3 72" fill="#009a8b" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M99.02 80.37C99.02 83.95985 96.10985 86.87 92.52 86.87 88.93015 86.87 86.02 83.95985 86.02 80.37 86.02 76.78015 88.93015 73.87 92.52 73.87 96.10985 73.87 99.02 76.78015 99.02 80.37" fill="#009a8b" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M110.5 103C110.5 105.4853 108.4853 107.5 106 107.5 103.5147 107.5 101.5 105.4853 101.5 103 101.5 100.5147 103.5147 98.5 106 98.5 108.4853 98.5 110.5 100.5147 110.5 103" fill="#dd9267" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" stroke-width="2.4" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ce492b" d="M144 98H122"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M118 98 126 93.5V102.5Z" fill="#ce492b" fill-rule="evenodd"/>
+<path transform="matrix(1,0,0,1,235,7)" stroke-width="2.4" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#ce492b" d="M50 98H72"/>
+<path transform="matrix(1,0,0,1,235,7)" d="M76 98 68 102.5V93.5Z" fill="#ce492b" fill-rule="evenodd"/>
+<path stroke-width="2.4" stroke-linecap="round" stroke-miterlimit="10" stroke-linejoin="miter" fill="none" stroke="#00786d" d="M212 95H233"/>
+<path d="M237 95 229 99.5V90.5Z" fill="#00786d" fill-rule="evenodd"/>
+</svg>

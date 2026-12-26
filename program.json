@@ -1,0 +1,1485 @@
+{
+  "title": "Upper body & core",
+  "targetSets": 2,
+  "targetReps": 10,
+  "restSeconds": [
+    60,
+    90
+  ],
+  "exercises": {
+    "incline": {
+      "name": "Incline chest press",
+      "area": "Upper chest",
+      "log": "machine",
+      "cue": "Use the incline machine. Press forward and up from upper chest level.",
+      "image": "exercises/incline.svg"
+    },
+    "chest": {
+      "name": "Horizontal chest press",
+      "area": "Overall chest",
+      "log": "machine",
+      "cue": "Set grips at mid-chest. Press straight forward with your back against the pad.",
+      "image": "exercises/chest.svg"
+    },
+    "lowrow": {
+      "name": "Seated cable row",
+      "area": "Back",
+      "log": "machine",
+      "cue": "Brace feet. Pull toward your lower ribs without leaning back. Return slowly.",
+      "image": "exercises/lowrow.svg"
+    },
+    "raise": {
+      "name": "Dumbbell lateral raise",
+      "area": "Side delts",
+      "log": "kgEach",
+      "cue": "Keep elbows soft. Lift slightly forward of your sides to shoulder height or lower.",
+      "image": "exercises/raise.svg"
+    },
+    "curl": {
+      "name": "Dumbbell curl",
+      "area": "Biceps",
+      "log": "kgEach",
+      "cue": "Start palms forward. Curl both weights up without moving your elbows forward.",
+      "image": "exercises/curl.svg"
+    },
+    "down": {
+      "name": "Bar pressdown",
+      "area": "Triceps",
+      "log": "machine",
+      "cue": "High pulley. Keep elbows by ribs. Press the bar down, then slowly bend elbows.",
+      "image": "exercises/down.svg"
+    },
+    "crunch": {
+      "name": "Short crunch",
+      "area": "Abs",
+      "log": "bodyweight",
+      "cue": "Keep feet flat and arms crossed. Exhale and lift just the shoulder blades.",
+      "image": "exercises/crunch.svg"
+    },
+    "decline": {
+      "name": "Decline chest press",
+      "area": "Lower chest",
+      "log": "machine",
+      "cue": "Use a decline machine. Press forward and slightly down. Keep shoulders back.",
+      "image": "exercises/decline.svg"
+    },
+    "pulldown": {
+      "name": "Lat pulldown",
+      "area": "Back",
+      "log": "machine",
+      "cue": "Secure the thigh pad. Pull the bar in front to upper chest level. Let it rise slowly.",
+      "image": "exercises/pulldown.svg"
+    },
+    "shoulder": {
+      "name": "Seated dumbbell press",
+      "area": "Shoulders",
+      "log": "kgEach",
+      "cue": "Keep your back supported. Press up from shoulder height without arching.",
+      "image": "exercises/shoulder.svg"
+    },
+    "hammer": {
+      "name": "Hammer curl",
+      "area": "Biceps",
+      "log": "kgEach",
+      "cue": "Palms face each other. Curl both weights with thumbs up and elbows tucked.",
+      "image": "exercises/hammer.svg"
+    },
+    "rope": {
+      "name": "Rope pressdown",
+      "area": "Triceps",
+      "log": "machine",
+      "cue": "High pulley. Keep elbows tucked. Press down and spread the ends by your hips.",
+      "image": "exercises/rope.svg"
+    },
+    "pallof": {
+      "name": "Pallof press",
+      "area": "Abs",
+      "log": "machine",
+      "cue": "Top view. Stand side-on to a chest-high cable. Press out without turning. Switch.",
+      "image": "exercises/pallof.svg",
+      "repsPerSide": 5
+    },
+    "supported": {
+      "name": "Chest-supported row",
+      "area": "Back",
+      "log": "machine",
+      "cue": "Rest your chest on the pad. Pull both elbows back, then reach forward slowly.",
+      "image": "exercises/supported.svg"
+    },
+    "fly": {
+      "name": "Reverse fly machine",
+      "area": "Rear delts",
+      "log": "machine",
+      "cue": "Top view. Face the pad. Open arms to shoulder level with a soft bend in elbows.",
+      "image": "exercises/fly.svg"
+    },
+    "cablecurl": {
+      "name": "Low cable curl",
+      "area": "Biceps",
+      "log": "machine",
+      "cue": "Face the low pulley. With palms up, curl the bar without leaning back.",
+      "image": "exercises/cablecurl.svg"
+    },
+    "wall": {
+      "name": "Close wall push-up",
+      "area": "Triceps",
+      "log": "bodyweight",
+      "cue": "Hands at shoulder width. Bend elbows close to ribs. Push back. Step in to ease.",
+      "image": "exercises/wall.svg"
+    },
+    "brace": {
+      "name": "Seated abdominal brace",
+      "area": "Abs",
+      "log": "bodyweight",
+      "cue": "Sit tall. Gently tense your waist for 3 seconds. Breathe, release and repeat.",
+      "image": "exercises/brace.svg",
+      "holdSeconds": 3
+    }
+  },
+  "weeks": [
+    {
+      "week": 1,
+      "priority": "Chest",
+      "days": [
+        {
+          "day": 1,
+          "name": "Monday",
+          "type": "focus",
+          "routine": "A",
+          "pdfPage": 3,
+          "moves": [
+            {
+              "id": "incline",
+              "effort": "focus"
+            },
+            {
+              "id": "chest",
+              "effort": "focus"
+            },
+            {
+              "id": "lowrow",
+              "effort": "light"
+            },
+            {
+              "id": "raise",
+              "effort": "light"
+            },
+            {
+              "id": "curl",
+              "effort": "light"
+            },
+            {
+              "id": "down",
+              "effort": "light"
+            },
+            {
+              "id": "crunch",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Tuesday",
+          "type": "light",
+          "routine": "B",
+          "pdfPage": 4,
+          "moves": [
+            {
+              "id": "decline",
+              "effort": "light"
+            },
+            {
+              "id": "pulldown",
+              "effort": "light"
+            },
+            {
+              "id": "shoulder",
+              "effort": "light"
+            },
+            {
+              "id": "hammer",
+              "effort": "light"
+            },
+            {
+              "id": "rope",
+              "effort": "light"
+            },
+            {
+              "id": "pallof",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Wednesday",
+          "type": "focus",
+          "routine": "C",
+          "pdfPage": 5,
+          "moves": [
+            {
+              "id": "chest",
+              "effort": "focus"
+            },
+            {
+              "id": "decline",
+              "effort": "focus"
+            },
+            {
+              "id": "supported",
+              "effort": "light"
+            },
+            {
+              "id": "fly",
+              "effort": "light"
+            },
+            {
+              "id": "cablecurl",
+              "effort": "light"
+            },
+            {
+              "id": "wall",
+              "effort": "light"
+            },
+            {
+              "id": "brace",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Thursday",
+          "type": "light",
+          "routine": "A",
+          "pdfPage": 6,
+          "moves": [
+            {
+              "id": "incline",
+              "effort": "light"
+            },
+            {
+              "id": "lowrow",
+              "effort": "light"
+            },
+            {
+              "id": "raise",
+              "effort": "light"
+            },
+            {
+              "id": "curl",
+              "effort": "light"
+            },
+            {
+              "id": "down",
+              "effort": "light"
+            },
+            {
+              "id": "crunch",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "name": "Friday",
+          "type": "focus",
+          "routine": "B",
+          "pdfPage": 7,
+          "moves": [
+            {
+              "id": "decline",
+              "effort": "focus"
+            },
+            {
+              "id": "incline",
+              "effort": "focus"
+            },
+            {
+              "id": "pulldown",
+              "effort": "light"
+            },
+            {
+              "id": "shoulder",
+              "effort": "light"
+            },
+            {
+              "id": "hammer",
+              "effort": "light"
+            },
+            {
+              "id": "rope",
+              "effort": "light"
+            },
+            {
+              "id": "pallof",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "name": "Saturday",
+          "type": "light",
+          "routine": "C",
+          "pdfPage": 8,
+          "moves": [
+            {
+              "id": "chest",
+              "effort": "light"
+            },
+            {
+              "id": "supported",
+              "effort": "light"
+            },
+            {
+              "id": "fly",
+              "effort": "light"
+            },
+            {
+              "id": "cablecurl",
+              "effort": "light"
+            },
+            {
+              "id": "wall",
+              "effort": "light"
+            },
+            {
+              "id": "brace",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "name": "Sunday",
+          "type": "rest",
+          "routine": null,
+          "pdfPage": 9,
+          "moves": []
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "priority": "Back",
+      "days": [
+        {
+          "day": 1,
+          "name": "Monday",
+          "type": "focus",
+          "routine": "A",
+          "pdfPage": 10,
+          "moves": [
+            {
+              "id": "lowrow",
+              "effort": "focus"
+            },
+            {
+              "id": "pulldown",
+              "effort": "focus"
+            },
+            {
+              "id": "incline",
+              "effort": "light"
+            },
+            {
+              "id": "raise",
+              "effort": "light"
+            },
+            {
+              "id": "curl",
+              "effort": "light"
+            },
+            {
+              "id": "down",
+              "effort": "light"
+            },
+            {
+              "id": "crunch",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Tuesday",
+          "type": "light",
+          "routine": "B",
+          "pdfPage": 11,
+          "moves": [
+            {
+              "id": "decline",
+              "effort": "light"
+            },
+            {
+              "id": "pulldown",
+              "effort": "light"
+            },
+            {
+              "id": "shoulder",
+              "effort": "light"
+            },
+            {
+              "id": "hammer",
+              "effort": "light"
+            },
+            {
+              "id": "rope",
+              "effort": "light"
+            },
+            {
+              "id": "pallof",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Wednesday",
+          "type": "focus",
+          "routine": "C",
+          "pdfPage": 12,
+          "moves": [
+            {
+              "id": "supported",
+              "effort": "focus"
+            },
+            {
+              "id": "lowrow",
+              "effort": "focus"
+            },
+            {
+              "id": "chest",
+              "effort": "light"
+            },
+            {
+              "id": "fly",
+              "effort": "light"
+            },
+            {
+              "id": "cablecurl",
+              "effort": "light"
+            },
+            {
+              "id": "wall",
+              "effort": "light"
+            },
+            {
+              "id": "brace",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Thursday",
+          "type": "light",
+          "routine": "A",
+          "pdfPage": 13,
+          "moves": [
+            {
+              "id": "incline",
+              "effort": "light"
+            },
+            {
+              "id": "lowrow",
+              "effort": "light"
+            },
+            {
+              "id": "raise",
+              "effort": "light"
+            },
+            {
+              "id": "curl",
+              "effort": "light"
+            },
+            {
+              "id": "down",
+              "effort": "light"
+            },
+            {
+              "id": "crunch",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "name": "Friday",
+          "type": "focus",
+          "routine": "B",
+          "pdfPage": 14,
+          "moves": [
+            {
+              "id": "pulldown",
+              "effort": "focus"
+            },
+            {
+              "id": "supported",
+              "effort": "focus"
+            },
+            {
+              "id": "decline",
+              "effort": "light"
+            },
+            {
+              "id": "shoulder",
+              "effort": "light"
+            },
+            {
+              "id": "hammer",
+              "effort": "light"
+            },
+            {
+              "id": "rope",
+              "effort": "light"
+            },
+            {
+              "id": "pallof",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "name": "Saturday",
+          "type": "light",
+          "routine": "C",
+          "pdfPage": 15,
+          "moves": [
+            {
+              "id": "chest",
+              "effort": "light"
+            },
+            {
+              "id": "supported",
+              "effort": "light"
+            },
+            {
+              "id": "fly",
+              "effort": "light"
+            },
+            {
+              "id": "cablecurl",
+              "effort": "light"
+            },
+            {
+              "id": "wall",
+              "effort": "light"
+            },
+            {
+              "id": "brace",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "name": "Sunday",
+          "type": "rest",
+          "routine": null,
+          "pdfPage": 16,
+          "moves": []
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "priority": "Shoulders",
+      "days": [
+        {
+          "day": 1,
+          "name": "Monday",
+          "type": "focus",
+          "routine": "A",
+          "pdfPage": 17,
+          "moves": [
+            {
+              "id": "raise",
+              "effort": "focus"
+            },
+            {
+              "id": "shoulder",
+              "effort": "focus"
+            },
+            {
+              "id": "incline",
+              "effort": "light"
+            },
+            {
+              "id": "lowrow",
+              "effort": "light"
+            },
+            {
+              "id": "curl",
+              "effort": "light"
+            },
+            {
+              "id": "down",
+              "effort": "light"
+            },
+            {
+              "id": "crunch",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Tuesday",
+          "type": "light",
+          "routine": "B",
+          "pdfPage": 18,
+          "moves": [
+            {
+              "id": "decline",
+              "effort": "light"
+            },
+            {
+              "id": "pulldown",
+              "effort": "light"
+            },
+            {
+              "id": "shoulder",
+              "effort": "light"
+            },
+            {
+              "id": "hammer",
+              "effort": "light"
+            },
+            {
+              "id": "rope",
+              "effort": "light"
+            },
+            {
+              "id": "pallof",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Wednesday",
+          "type": "focus",
+          "routine": "C",
+          "pdfPage": 19,
+          "moves": [
+            {
+              "id": "fly",
+              "effort": "focus"
+            },
+            {
+              "id": "raise",
+              "effort": "focus"
+            },
+            {
+              "id": "chest",
+              "effort": "light"
+            },
+            {
+              "id": "supported",
+              "effort": "light"
+            },
+            {
+              "id": "cablecurl",
+              "effort": "light"
+            },
+            {
+              "id": "wall",
+              "effort": "light"
+            },
+            {
+              "id": "brace",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Thursday",
+          "type": "light",
+          "routine": "A",
+          "pdfPage": 20,
+          "moves": [
+            {
+              "id": "incline",
+              "effort": "light"
+            },
+            {
+              "id": "lowrow",
+              "effort": "light"
+            },
+            {
+              "id": "raise",
+              "effort": "light"
+            },
+            {
+              "id": "curl",
+              "effort": "light"
+            },
+            {
+              "id": "down",
+              "effort": "light"
+            },
+            {
+              "id": "crunch",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "name": "Friday",
+          "type": "focus",
+          "routine": "B",
+          "pdfPage": 21,
+          "moves": [
+            {
+              "id": "shoulder",
+              "effort": "focus"
+            },
+            {
+              "id": "fly",
+              "effort": "focus"
+            },
+            {
+              "id": "decline",
+              "effort": "light"
+            },
+            {
+              "id": "pulldown",
+              "effort": "light"
+            },
+            {
+              "id": "hammer",
+              "effort": "light"
+            },
+            {
+              "id": "rope",
+              "effort": "light"
+            },
+            {
+              "id": "pallof",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "name": "Saturday",
+          "type": "light",
+          "routine": "C",
+          "pdfPage": 22,
+          "moves": [
+            {
+              "id": "chest",
+              "effort": "light"
+            },
+            {
+              "id": "supported",
+              "effort": "light"
+            },
+            {
+              "id": "fly",
+              "effort": "light"
+            },
+            {
+              "id": "cablecurl",
+              "effort": "light"
+            },
+            {
+              "id": "wall",
+              "effort": "light"
+            },
+            {
+              "id": "brace",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "name": "Sunday",
+          "type": "rest",
+          "routine": null,
+          "pdfPage": 23,
+          "moves": []
+        }
+      ]
+    },
+    {
+      "week": 4,
+      "priority": "Biceps",
+      "days": [
+        {
+          "day": 1,
+          "name": "Monday",
+          "type": "focus",
+          "routine": "A",
+          "pdfPage": 24,
+          "moves": [
+            {
+              "id": "curl",
+              "effort": "focus"
+            },
+            {
+              "id": "hammer",
+              "effort": "focus"
+            },
+            {
+              "id": "incline",
+              "effort": "light"
+            },
+            {
+              "id": "lowrow",
+              "effort": "light"
+            },
+            {
+              "id": "raise",
+              "effort": "light"
+            },
+            {
+              "id": "down",
+              "effort": "light"
+            },
+            {
+              "id": "crunch",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Tuesday",
+          "type": "light",
+          "routine": "B",
+          "pdfPage": 25,
+          "moves": [
+            {
+              "id": "decline",
+              "effort": "light"
+            },
+            {
+              "id": "pulldown",
+              "effort": "light"
+            },
+            {
+              "id": "shoulder",
+              "effort": "light"
+            },
+            {
+              "id": "hammer",
+              "effort": "light"
+            },
+            {
+              "id": "rope",
+              "effort": "light"
+            },
+            {
+              "id": "pallof",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Wednesday",
+          "type": "focus",
+          "routine": "C",
+          "pdfPage": 26,
+          "moves": [
+            {
+              "id": "cablecurl",
+              "effort": "focus"
+            },
+            {
+              "id": "curl",
+              "effort": "focus"
+            },
+            {
+              "id": "chest",
+              "effort": "light"
+            },
+            {
+              "id": "supported",
+              "effort": "light"
+            },
+            {
+              "id": "fly",
+              "effort": "light"
+            },
+            {
+              "id": "wall",
+              "effort": "light"
+            },
+            {
+              "id": "brace",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Thursday",
+          "type": "light",
+          "routine": "A",
+          "pdfPage": 27,
+          "moves": [
+            {
+              "id": "incline",
+              "effort": "light"
+            },
+            {
+              "id": "lowrow",
+              "effort": "light"
+            },
+            {
+              "id": "raise",
+              "effort": "light"
+            },
+            {
+              "id": "curl",
+              "effort": "light"
+            },
+            {
+              "id": "down",
+              "effort": "light"
+            },
+            {
+              "id": "crunch",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "name": "Friday",
+          "type": "focus",
+          "routine": "B",
+          "pdfPage": 28,
+          "moves": [
+            {
+              "id": "hammer",
+              "effort": "focus"
+            },
+            {
+              "id": "cablecurl",
+              "effort": "focus"
+            },
+            {
+              "id": "decline",
+              "effort": "light"
+            },
+            {
+              "id": "pulldown",
+              "effort": "light"
+            },
+            {
+              "id": "shoulder",
+              "effort": "light"
+            },
+            {
+              "id": "rope",
+              "effort": "light"
+            },
+            {
+              "id": "pallof",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "name": "Saturday",
+          "type": "light",
+          "routine": "C",
+          "pdfPage": 29,
+          "moves": [
+            {
+              "id": "chest",
+              "effort": "light"
+            },
+            {
+              "id": "supported",
+              "effort": "light"
+            },
+            {
+              "id": "fly",
+              "effort": "light"
+            },
+            {
+              "id": "cablecurl",
+              "effort": "light"
+            },
+            {
+              "id": "wall",
+              "effort": "light"
+            },
+            {
+              "id": "brace",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "name": "Sunday",
+          "type": "rest",
+          "routine": null,
+          "pdfPage": 30,
+          "moves": []
+        }
+      ]
+    },
+    {
+      "week": 5,
+      "priority": "Triceps",
+      "days": [
+        {
+          "day": 1,
+          "name": "Monday",
+          "type": "focus",
+          "routine": "A",
+          "pdfPage": 31,
+          "moves": [
+            {
+              "id": "down",
+              "effort": "focus"
+            },
+            {
+              "id": "rope",
+              "effort": "focus"
+            },
+            {
+              "id": "incline",
+              "effort": "light"
+            },
+            {
+              "id": "lowrow",
+              "effort": "light"
+            },
+            {
+              "id": "raise",
+              "effort": "light"
+            },
+            {
+              "id": "curl",
+              "effort": "light"
+            },
+            {
+              "id": "crunch",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Tuesday",
+          "type": "light",
+          "routine": "B",
+          "pdfPage": 32,
+          "moves": [
+            {
+              "id": "decline",
+              "effort": "light"
+            },
+            {
+              "id": "pulldown",
+              "effort": "light"
+            },
+            {
+              "id": "shoulder",
+              "effort": "light"
+            },
+            {
+              "id": "hammer",
+              "effort": "light"
+            },
+            {
+              "id": "rope",
+              "effort": "light"
+            },
+            {
+              "id": "pallof",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Wednesday",
+          "type": "focus",
+          "routine": "C",
+          "pdfPage": 33,
+          "moves": [
+            {
+              "id": "wall",
+              "effort": "focus"
+            },
+            {
+              "id": "down",
+              "effort": "focus"
+            },
+            {
+              "id": "chest",
+              "effort": "light"
+            },
+            {
+              "id": "supported",
+              "effort": "light"
+            },
+            {
+              "id": "fly",
+              "effort": "light"
+            },
+            {
+              "id": "cablecurl",
+              "effort": "light"
+            },
+            {
+              "id": "brace",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Thursday",
+          "type": "light",
+          "routine": "A",
+          "pdfPage": 34,
+          "moves": [
+            {
+              "id": "incline",
+              "effort": "light"
+            },
+            {
+              "id": "lowrow",
+              "effort": "light"
+            },
+            {
+              "id": "raise",
+              "effort": "light"
+            },
+            {
+              "id": "curl",
+              "effort": "light"
+            },
+            {
+              "id": "down",
+              "effort": "light"
+            },
+            {
+              "id": "crunch",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "name": "Friday",
+          "type": "focus",
+          "routine": "B",
+          "pdfPage": 35,
+          "moves": [
+            {
+              "id": "rope",
+              "effort": "focus"
+            },
+            {
+              "id": "wall",
+              "effort": "focus"
+            },
+            {
+              "id": "decline",
+              "effort": "light"
+            },
+            {
+              "id": "pulldown",
+              "effort": "light"
+            },
+            {
+              "id": "shoulder",
+              "effort": "light"
+            },
+            {
+              "id": "hammer",
+              "effort": "light"
+            },
+            {
+              "id": "pallof",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "name": "Saturday",
+          "type": "light",
+          "routine": "C",
+          "pdfPage": 36,
+          "moves": [
+            {
+              "id": "chest",
+              "effort": "light"
+            },
+            {
+              "id": "supported",
+              "effort": "light"
+            },
+            {
+              "id": "fly",
+              "effort": "light"
+            },
+            {
+              "id": "cablecurl",
+              "effort": "light"
+            },
+            {
+              "id": "wall",
+              "effort": "light"
+            },
+            {
+              "id": "brace",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "name": "Sunday",
+          "type": "rest",
+          "routine": null,
+          "pdfPage": 37,
+          "moves": []
+        }
+      ]
+    },
+    {
+      "week": 6,
+      "priority": "Abs",
+      "days": [
+        {
+          "day": 1,
+          "name": "Monday",
+          "type": "focus",
+          "routine": "A",
+          "pdfPage": 38,
+          "moves": [
+            {
+              "id": "crunch",
+              "effort": "focus"
+            },
+            {
+              "id": "pallof",
+              "effort": "focus"
+            },
+            {
+              "id": "incline",
+              "effort": "light"
+            },
+            {
+              "id": "lowrow",
+              "effort": "light"
+            },
+            {
+              "id": "raise",
+              "effort": "light"
+            },
+            {
+              "id": "curl",
+              "effort": "light"
+            },
+            {
+              "id": "down",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 2,
+          "name": "Tuesday",
+          "type": "light",
+          "routine": "B",
+          "pdfPage": 39,
+          "moves": [
+            {
+              "id": "decline",
+              "effort": "light"
+            },
+            {
+              "id": "pulldown",
+              "effort": "light"
+            },
+            {
+              "id": "shoulder",
+              "effort": "light"
+            },
+            {
+              "id": "hammer",
+              "effort": "light"
+            },
+            {
+              "id": "rope",
+              "effort": "light"
+            },
+            {
+              "id": "pallof",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 3,
+          "name": "Wednesday",
+          "type": "focus",
+          "routine": "C",
+          "pdfPage": 40,
+          "moves": [
+            {
+              "id": "brace",
+              "effort": "focus"
+            },
+            {
+              "id": "crunch",
+              "effort": "focus"
+            },
+            {
+              "id": "chest",
+              "effort": "light"
+            },
+            {
+              "id": "supported",
+              "effort": "light"
+            },
+            {
+              "id": "fly",
+              "effort": "light"
+            },
+            {
+              "id": "cablecurl",
+              "effort": "light"
+            },
+            {
+              "id": "wall",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 4,
+          "name": "Thursday",
+          "type": "light",
+          "routine": "A",
+          "pdfPage": 41,
+          "moves": [
+            {
+              "id": "incline",
+              "effort": "light"
+            },
+            {
+              "id": "lowrow",
+              "effort": "light"
+            },
+            {
+              "id": "raise",
+              "effort": "light"
+            },
+            {
+              "id": "curl",
+              "effort": "light"
+            },
+            {
+              "id": "down",
+              "effort": "light"
+            },
+            {
+              "id": "crunch",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 5,
+          "name": "Friday",
+          "type": "focus",
+          "routine": "B",
+          "pdfPage": 42,
+          "moves": [
+            {
+              "id": "pallof",
+              "effort": "focus"
+            },
+            {
+              "id": "brace",
+              "effort": "focus"
+            },
+            {
+              "id": "decline",
+              "effort": "light"
+            },
+            {
+              "id": "pulldown",
+              "effort": "light"
+            },
+            {
+              "id": "shoulder",
+              "effort": "light"
+            },
+            {
+              "id": "hammer",
+              "effort": "light"
+            },
+            {
+              "id": "rope",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 6,
+          "name": "Saturday",
+          "type": "light",
+          "routine": "C",
+          "pdfPage": 43,
+          "moves": [
+            {
+              "id": "chest",
+              "effort": "light"
+            },
+            {
+              "id": "supported",
+              "effort": "light"
+            },
+            {
+              "id": "fly",
+              "effort": "light"
+            },
+            {
+              "id": "cablecurl",
+              "effort": "light"
+            },
+            {
+              "id": "wall",
+              "effort": "light"
+            },
+            {
+              "id": "brace",
+              "effort": "light"
+            }
+          ]
+        },
+        {
+          "day": 7,
+          "name": "Sunday",
+          "type": "rest",
+          "routine": null,
+          "pdfPage": 44,
+          "moves": []
+        }
+      ]
+    }
+  ]
+}
